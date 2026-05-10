@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 8 - Tabla del 7</title>
+    <style>
+        * {margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif;}
+        body {background-color: #f0f4f8; padding: 30px; max-width: 800px; margin: 0 auto;}
+        .tarjeta {background: rgb(174, 246, 234); padding: 25px; border-radius: 10px; box-shadow: 0 3px 8px rgba(0,0,0,0.1);}
+        h2 {color: #006970; margin-bottom: 20px; font-size: 22px;}
+        .resultado {background-color: #f1f3f4; padding: 12px 18px; border-radius: 6px; font-size: 17px; color: #222; line-height: 1.6;}
+        .volver {display: inline-block; margin-top: 20px; color: #006970; text-decoration: none; font-weight: bold;}
+        .volver:hover {text-decoration: underline;}
+    </style>
+</head>
+<body>
+    <div class="tarjeta">
+        <h2>8. Tabla de multiplicar</h2>
+        
+        <div class="resultado">
+            <script>
+                let numero = 7;
+                for (let i = 1; i <= 10; i++) {
+                    document.write(`${numero} x ${i} = ${numero * i}<br>`);
+                }
+            </script>
+        </div>
+
+        <a href="index.html" class="volver">← Volver al menú</a>
+    </div>
+</body>
+</html>
